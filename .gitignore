@@ -1,0 +1,5 @@
+__pycache__/
+venv/
+.pulumi-home/
+.pulumi-state/
+*-state.json

@@ -1,0 +1,6 @@
+name: awsx-state-migration
+runtime:
+  name: python
+  options:
+    virtualenv: venv
+description: Migrates an AWSX ECR repository component to plain AWS resources without replacement
